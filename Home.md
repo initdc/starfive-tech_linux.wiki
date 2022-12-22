@@ -9,6 +9,6 @@ sudo apt install gcc-riscv64-linux-gnu
 export ARCH=riscv CROSS_COMPILE=riscv64-linux-gnu-
 
 make starfive_visionfive2_defconfig
-make deb-pkg
-make tar-pkg
+make -j$(nproc) deb-pkg
+make -j$(nproc) tar-pkg
 ```
